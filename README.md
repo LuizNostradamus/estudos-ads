@@ -10,8 +10,8 @@ Aqui ficam organizados todos os exercícios, anotações e projetos de aula — 
 |-------|----------|
 | `html/` | HTML, CSS, Bootstrap, portfólios e projetos de front-end |
 | `javascript/` | Exercícios de JavaScript (manipulação de DOM, eventos, calculadoras) |
-| `python/` | Lógica, loops, condicionais, POO, tkinter, Streamlit, pandas |
-| `sql/` | Aulas, exercícios e projetos com MySQL/SQLite → [`sql/README.md`](sql/README.md) |
+| `python/` | Lógica, loops, condicionais, POO, tkinter, Streamlit |
+| `sql/` | Aulas, exercícios e projetos com MySQL/SQLite/pandas → [`sql/README.md`](sql/README.md) |
 | `powerbi/` | Dashboards, gráficos e relatórios em Power BI → [`powerbi/README.md`](powerbi/README.md) |
 | `logica/` | Fluxogramas e raciocínio lógico |
 | `git/` | Estudos e testes de Git/GitHub |
@@ -41,6 +41,8 @@ Se o repositório original ainda existir no GitHub, ele é apenas histórico —
 | `power_BI` | `powerbi/vendas_maiores_menores` |
 | `grafico_BI` | `powerbi/grafico_clientes` |
 | `exercicio_BI` | `powerbi/mapas` |
+| `hortifruti_banco` | `sql/hortifruti_banco` |
+| `pandas_banco` | `sql/pandas_banco` |
 
 ## 📌 Regras de organização
 
